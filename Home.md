@@ -68,7 +68,7 @@ This class represents the edges of the DWGraph
 
 DWGraph_Algo - represents a directed weighted graph algorithems
 
-Main methods:
+### Main methods:
 
 isConnected() - This method uses the BFS() and the ReverseCopy() - To check if the graph is really connected and it is possible to reach every node from every other node we have used the BFS algorthem to determine if all the nodes of the graph where visited which means its connected.
 But because this is a directional graph  it is not enough to check if the graph is connected to we use the ReverseCopy method to reverse all the edges of the graph and than using the BFS algorithem yet again and than and only than if all the nodes were visted and their tags were changed than the graph is connected.
@@ -95,4 +95,56 @@ While going through each node it uses a LinkedList and a comperator to check wha
 |     load() | loads a graph from a file via Deserialization     |
 
 
+## how to start a game: clicking Ex2.jar file
+When the game starts you will need to login with your id and than choose a level.
 
+
+There will be 2 pop ups that will apear on your screen.
+
+
+The first one will ask you for your id number and the second will ask for a level to choose between 0 - 23.
+
+![login](https://user-images.githubusercontent.com/74146562/102774345-79581000-4393-11eb-94ec-84f8ba71ffbd.png)
+
+![level](https://user-images.githubusercontent.com/74146562/102774508-ce942180-4393-11eb-98c1-5268aa4f534c.png)
+
+
+After you answer both pop ups you will procedure to the Pokemon game panel.
+
+The game itself contains three different "objects" - a loaded directed graph according to the chosen level, the number of agents, and pokemons and they are all affected according to the level u have chosen.
+
+The main goal of the game is to catch as many pokemons using an automatic agent who will go through the directed graph and catch them , gaining points on each pokemon.
+  
+
+When the game starts a directed weighted graph  will be loaded  and according to the level you choose the map and number of agents will change.
+
+![pokemongame](https://user-images.githubusercontent.com/74146562/102796202-994cfb00-43b6-11eb-8f1c-9523588e5904.png)
+
+## Grades
+
+| Level | Moves |   Grade |
+| ------------- | ------------- |------------- |
+|  0   |   233    |     164      |
+|     1|      87 |         679 |
+|  2   |       261|          325|
+|  3   |       778|         1015 |
+|   4  |       219|       256|
+|   5  |       516|       872|
+|   6  |       189|       85|
+|   7  |       584|       442|
+|   8  |       175|       82|
+|   9  |      492 |       516|
+|   10  |     189  |140       |
+|   11  |       580| 1874      |
+|   12  |   192    |      79 |
+|   13  |      369 |310       |
+|   14  |     164  |85       |
+|   15  |   482    |       39|
+|   16  |165       |145       |
+|   17  |      499 |  1192     |
+|   18  |    170   |  52     |
+|   19  |  412     |    375   |
+|   20  |  176     |   152    |
+|   21  | 495      |   339    |
+|   22  |    167   |173       |
+|   23  |  469     |  992     |
